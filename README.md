@@ -14,7 +14,7 @@ Atualmente, estou direcionando meus estudos para:
 
 ### GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&title_color=E75480&text_color=C71585&icon_color=FF69B4&bg_color=FFF0F5&border_color=FFB6C1)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alyrofesh&show_icons=true&title_color=E75480&text_color=C71585&icon_color=FF69B4&bg_color=FFF0F5&border_color=FFB6C1)
 
 
 ### My Contributions
