@@ -11,8 +11,6 @@ Atualmente, estou direcionando meus estudos para:
 - 📈 Análise de desempenho, métricas e otimização de modelos.
 - 💗Curiosidade: Adoro aprender novas tecnologias, ler, praticar esportes e incentivar mais meninas a ingressarem na área de tecnologia!
 
-<br><br>
-
 ### GitHub Stats
 
 <div align="left">
