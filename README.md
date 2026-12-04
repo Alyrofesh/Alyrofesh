@@ -1,7 +1,7 @@
 ## Oiii! Eu sou a Alice
 
 Sou estudante de Ciência da Computação na UFABC. Gosto de entender como as coisas funcionam, transformar problemas em soluções e descobrir o que podemos fazer com a tecnologia.🧠✨
-
+<br><br>
 Atualmente, estou direcionando meus estudos para:
 
 - 🤖 Machine Learning e desenvolvimento de modelos preditivos.
@@ -10,6 +10,8 @@ Atualmente, estou direcionando meus estudos para:
 - 🐍 Desenvolvimento com Python e bibliotecas como Pandas, NumPy e Scikit-learn.
 - 📈 Análise de desempenho, métricas e otimização de modelos.
 - 💗Curiosidade: Adoro aprender novas tecnologias, ler, praticar esportes e incentivar mais meninas a ingressarem na área de tecnologia!
+
+<br><br>
 
 ### GitHub Stats
 
@@ -35,11 +37,11 @@ Atualmente, estou direcionando meus estudos para:
 
 <h2 align="left">୨୧ Let's connect!</h2>
 
-<p>Vamos trocar ideias e compartilhar conhecimento! 💌</p>
+<p>Vamos trocar ideias e compartilhar conhecimento!</p>
 
 <div align="left">
     <a href="https://www.linkedin.com/in/seu-nome-seu-codigo/" target="_blank">
-       <img src="https://img.shields.io/badge/LinkedIn-8064A8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+       <img src="https://img.shields.io/badge/LinkedIn-E6A3CB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
 </div>
 
