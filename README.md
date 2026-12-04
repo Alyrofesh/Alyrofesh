@@ -11,11 +11,6 @@ Atualmente, estou direcionando meus estudos para:
 - 📈 Análise de desempenho, métricas e otimização de modelos.
 - 💗Curiosidade: Adoro aprender novas tecnologias, ler, praticar esportes e incentivar mais meninas a ingressarem na área de tecnologia!
 
-<a href="https://www.linkedin.com/in/SEU-LINKEDIN/" target="_blank">
-  <img src="https://cdn.simpleicons.org/linkedin/FFFFFF" width="16" />
-  ** LinkedIn | Vamos conectar!**
-</a>
-
 ### GitHub Stats
 
 <div align="left">
@@ -36,5 +31,26 @@ Atualmente, estou direcionando meus estudos para:
 ### My Contributions
 
 ![Pink Snake](https://raw.githubusercontent.com/Alyrofesh/Alyrofesh/output/github-contribution-grid-snake.svg)
+
+
+<h2 align="left">୨୧ Let's connect!</h2>
+
+<p>Vamos trocar ideias e compartilhar conhecimento! 💌</p>
+
+<div align="left">
+  <a href="SEU_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-E6A3CB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="SEU_GITHUB">
+    <img src="https://img.shields.io/badge/GitHub-8064A8?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:SEU_EMAIL">
+    <img src="https://img.shields.io/badge/E--mail-C9A7E8?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="SEU_INSTAGRAM">
+    <img src="https://img.shields.io/badge/Instagram-F7C5DE?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+</div>
+
 
 
