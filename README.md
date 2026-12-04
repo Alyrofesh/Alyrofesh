@@ -2,6 +2,10 @@
 
 Sou estudante de Ciência da Computação na UFABC. Gosto de entender como as coisas funcionam, transformar problemas em soluções e descobrir o que podemos fazer com a tecnologia.🧠✨
 
+<a href="www.linkedin.com/in/Alyrofesh" target="_blank">
+  <img src="https://img.shields.io/badge/♡_Vamos_conectar!-D98BB8?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
 Atualmente, estou direcionando meus estudos para:
 
 - 🤖 Machine Learning e desenvolvimento de modelos preditivos.
@@ -32,8 +36,4 @@ Atualmente, estou direcionando meus estudos para:
 
 ![Pink Snake](https://raw.githubusercontent.com/Alyrofesh/Alyrofesh/output/github-contribution-grid-snake.svg)
 
-###  Where to find me?
 
-💼 [LinkedIn](www.linkedin.com/in/Alyrofesh)
-
-💌 Let's connect and talk about technology!
