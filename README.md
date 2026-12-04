@@ -13,4 +13,4 @@ Atualmente, estou direcionando meus estudos para:
 
 ## 🐍 My Contributions
 
-![Pink Snake](https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake.svg)
+![Pink Snake](https://raw.githubusercontent.com/Alyrofesh/Alyrofesh/output/github-contribution-grid-snake.svg)
