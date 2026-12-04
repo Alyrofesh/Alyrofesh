@@ -14,10 +14,7 @@ Atualmente, estou direcionando meus estudos para:
 
 ### GitHub Stats
 
-
-## 📊 GitHub Stats
-
-<div align="center">
+<div align="left">
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Alyrofesh&include_all_commits=true&theme=jolly"/>
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=Alyrofesh&langs_count=4&theme=jolly"/>
 </div>
