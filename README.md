@@ -2,9 +2,9 @@
 
 Sou estudante de Ciência da Computação na UFABC. Gosto de entender como as coisas funcionam, transformar problemas em soluções e descobrir o que podemos fazer com a tecnologia.🧠✨
 
-<a href="www.linkedin.com/in/Alyrofesh" target="_blank">
-  <img src="https://img.shields.io/badge/♡_Vamos_conectar!-D98BB8?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<a href="https://www.linkedin.com/in/Alyrofesh/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Conecte--se comigo-E8A4C9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>  
 
 Atualmente, estou direcionando meus estudos para:
 
