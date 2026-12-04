@@ -39,18 +39,19 @@ Atualmente, estou direcionando meus estudos para:
 
 <div align="left">
   <a href="SEU_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-E6A3CB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-E6A3CB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="SEU_GITHUB">
-    <img src="https://img.shields.io/badge/GitHub-8064A8?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-8064A8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="mailto:SEU_EMAIL">
-    <img src="https://img.shields.io/badge/E--mail-C9A7E8?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-C9A7E8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="SEU_INSTAGRAM">
-    <img src="https://img.shields.io/badge/Instagram-F7C5DE?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-F7C5DE?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </div>
+
 
 
 
