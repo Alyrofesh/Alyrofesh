@@ -11,7 +11,7 @@ Atualmente, estou direcionando meus estudos para:
 - 📈 Análise de desempenho, métricas e otimização de modelos.
 - 💗Curiosidade: Adoro aprender novas tecnologias, ler, praticar esportes e incentivar mais meninas a ingressarem na área de tecnologia!
 
-<a href="www.linkedin.com/in/alice-rofes" target="_blank">
+<a href="www.linkedin.com/in/Alyrofesh" target="_blank">
   <img src="https://img.shields.io/badge/Let's_connect!-C084FC?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
