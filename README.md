@@ -38,18 +38,9 @@ Atualmente, estou direcionando meus estudos para:
 <p>Vamos trocar ideias e compartilhar conhecimento! 💌</p>
 
 <div align="left">
-  <a href="SEU_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-E6A3CB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="SEU_GITHUB">
-    <img src="https://img.shields.io/badge/GitHub-8064A8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:SEU_EMAIL">
-    <img src="https://img.shields.io/badge/Email-C9A7E8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="SEU_INSTAGRAM">
-    <img src="https://img.shields.io/badge/Instagram-F7C5DE?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+    <a href="https://www.linkedin.com/in/seu-nome-seu-codigo/" target="_blank">
+       <img src="https://img.shields.io/badge/LinkedIn-E6A3CB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
 </div>
 
 
