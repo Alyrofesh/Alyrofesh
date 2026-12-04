@@ -38,7 +38,7 @@ Atualmente, estou direcionando meus estudos para:
 <p>Vamos trocar ideias e compartilhar conhecimento!</p>
 
 <div align="left">
-    <a href="https://www.linkedin.com/in/seu-nome-seu-codigo/" target="_blank">
+    <a href="https://www.linkedin.com/in/Alyrofesh/" target="_blank">
        <img src="https://img.shields.io/badge/LinkedIn-E6A3CB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
 </div>
