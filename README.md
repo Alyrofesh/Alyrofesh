@@ -2,10 +2,6 @@
 
 Sou estudante de Ciência da Computação na UFABC. Gosto de entender como as coisas funcionam, transformar problemas em soluções e descobrir o que podemos fazer com a tecnologia.🧠✨
 
-<a href="https://www.linkedin.com/in/Alyrofesh/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Conecte--se comigo-E8A4C9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>  
-
 Atualmente, estou direcionando meus estudos para:
 
 - 🤖 Machine Learning e desenvolvimento de modelos preditivos.
@@ -14,6 +10,11 @@ Atualmente, estou direcionando meus estudos para:
 - 🐍 Desenvolvimento com Python e bibliotecas como Pandas, NumPy e Scikit-learn.
 - 📈 Análise de desempenho, métricas e otimização de modelos.
 - 💗Curiosidade: Adoro aprender novas tecnologias, ler, praticar esportes e incentivar mais meninas a ingressarem na área de tecnologia!
+
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN/" target="_blank">
+  <img src="https://cdn.simpleicons.org/linkedin/FFFFFF" width="16" />
+  ** LinkedIn | Vamos conectar!**
+</a>
 
 ### GitHub Stats
 
