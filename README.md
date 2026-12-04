@@ -11,3 +11,6 @@ Atualmente, estou direcionando meus estudos para:
 - 📈 Análise de desempenho, métricas e otimização de modelos.
 - 💗Curiosidade: Adoro aprender novas tecnologias, ler, praticar esportes e incentivar mais meninas a ingressarem na área de tecnologia!
 
+## 🐍 My Contributions
+
+![Pink Snake](https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake.svg)
