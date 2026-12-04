@@ -1,16 +1,13 @@
-## Hi there 👋
+## Oiii! Eu sou a Alice
 
-<!--
-**Alyrofesh/Alyrofesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Ciência da Computação na UFABC. Gosto de entender como as coisas funcionam, transformar problemas em soluções e descobrir o que podemos fazer com a tecnologia.🧠✨
 
-Here are some ideas to get you started:
+Atualmente, estou direcionando meus estudos para:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 Machine Learning e desenvolvimento de modelos preditivos.
+- 📊 Ciência de Dados e análise exploratória de dados.
+- 🧠 Redes Neurais e Inteligência Artificial.
+- 🐍 Desenvolvimento com Python e bibliotecas como Pandas, NumPy e Scikit-learn.
+- 📈 Análise de desempenho, métricas e otimização de modelos.
+- 💗Curiosidade: Adoro aprender novas tecnologias, ler, praticar esportes e incentivar mais meninas a ingressarem na área de tecnologia!
+
