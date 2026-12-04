@@ -11,10 +11,6 @@ Atualmente, estou direcionando meus estudos para:
 - 📈 Análise de desempenho, métricas e otimização de modelos.
 - 💗Curiosidade: Adoro aprender novas tecnologias, ler, praticar esportes e incentivar mais meninas a ingressarem na área de tecnologia!
 
-<a href="www.linkedin.com/in/Alyrofesh" target="_blank">
-  <img src="https://img.shields.io/badge/Let's_connect!-C084FC?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
 ### GitHub Stats
 
 <div align="left">
@@ -35,3 +31,9 @@ Atualmente, estou direcionando meus estudos para:
 ### My Contributions
 
 ![Pink Snake](https://raw.githubusercontent.com/Alyrofesh/Alyrofesh/output/github-contribution-grid-snake.svg)
+
+###  Where to find me?
+
+💼 [LinkedIn](www.linkedin.com/in/Alyrofesh)
+
+💌 Let's connect and talk about technology!
