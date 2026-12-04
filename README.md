@@ -19,6 +19,12 @@ Atualmente, estou direcionando meus estudos para:
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=Alyrofesh&langs_count=4&theme=jolly"/>
 </div>
 
+### Languages and Tools
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,git,github,vscode,mysql&theme=light" />
+</div>
+
 
 ### My Contributions
 
