@@ -39,7 +39,7 @@ Atualmente, estou direcionando meus estudos para:
 
 <div align="left">
     <a href="https://www.linkedin.com/in/seu-nome-seu-codigo/" target="_blank">
-       <img src="https://img.shields.io/badge/LinkedIn-E6A3CB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+       <img src="https://img.shields.io/badge/LinkedIn-8064A8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
 </div>
 
